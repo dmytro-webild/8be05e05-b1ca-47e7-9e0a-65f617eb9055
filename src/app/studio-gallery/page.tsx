@@ -58,7 +58,7 @@ export default function StudioGalleryPage() {
                                 title: "Collaborative Workspaces",                                description: "Our studio promotes creativity and teamwork, with open spaces and natural light fostering innovation and a stimulating environment.",                                imageSrc: "https://img.b2bpic.net/free-photo/modern-office-space_23-2149021480.jpg"
                             },
                             {
-                                title: "Materiality & Detail",                                description: "An emphasis on high-quality materials and meticulous detailing defines our architectural approach, creating spaces that are both robust and refined.",                                imageSrc: "https://img.b2bpic.net/free-photo/minimalist-architectural-building-details_23-2151870844.jpg"
+                                title: "Materiality & Detail",                                description: "An emphasis on high-quality materials and meticulous detailing defines our architectural approach, creating spaces that are both robust and refined.",                                imageSrc: "https://img.b2bpic.net/free-photo/minimalist-architectural-building-details_23-2151870844.jpg?_wi=2"
                             }
                         ]}
                         className="py-32 md:py-48"
