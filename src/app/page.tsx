@@ -18,24 +18,23 @@ export default function ArchitectureStudioPage() {
             borderRadius="soft"
             contentWidth="smallMedium"
             sizing="largeSizeMediumTitles"
-            background="aurora"
-            cardStyle="glass-elevated"
-            primaryButtonStyle="double-inset"
+            background="noise"
+            cardStyle="solid"
+            primaryButtonStyle="flat"
             secondaryButtonStyle="solid"
-            headingFontWeight="bold"
+            headingFontWeight="normal"
         >
             <ReactLenis root>
                 <div id="nav" data-section="nav">
                     <NavbarLayoutFloatingInline
-                        brandName="Studio"
+                        brandName="HPA Design Studio"
                         navItems={[
                             { name: "Work", id: "projects" },
                             { name: "Philosophy", id: "philosophy" },
                             { name: "Contact", id: "contact" }
                         ]}
                         button={{
-                            text: "Inquire",
-                            href: "contact"
+                            text: "Get in Touch",                            href: "contact"
                         }}
                         className="text-xs tracking-widest uppercase"
                         navItemClassName="text-sm font-light tracking-wide"
@@ -46,8 +45,8 @@ export default function ArchitectureStudioPage() {
                 <div id="hero" data-section="hero">
                     <HeroSplit
                         background={{ variant: "plain" }}
-                        title="Timeless Architecture"
-                        description="We craft spaces that transcend trend, marrying restraint with precision. Each project is a dialogue between site, material, and intention."
+                        title="Crafting Spaces. Inspiring Lives."
+                        description="We design and build bespoke architectural and interior solutions, creating timeless spaces that harmonise function, form, and environment."
                         imagePosition="right"
                         imageSrc="https://img.b2bpic.net/free-photo/minimalist-architectural-building-details_23-2151870844.jpg"
                         imageAlt="modern building architecture minimalist interior concrete"
@@ -65,7 +64,7 @@ export default function ArchitectureStudioPage() {
 
                 <div id="philosophy" data-section="philosophy">
                     <TextAbout
-                        title="We believe architecture should speak quietly. Good design requires no explanation—it exists with purpose and restraint, allowing inhabitants to inhabit space without distraction. Our practice centers on understanding context, respecting material honesty, and creating timeless environments."
+                        title="At HPA Design Studio, our philosophy is rooted in clarity, functionality, and enduring beauty. We believe in design that transcends fleeting trends, creating environments that are both serene and purposeful. Our approach is a thoughtful integration of site, client vision, and sustainable practices, resulting in spaces that enrich lives and stand the test of time."
                         useInvertedBackground={false}
                         className="py-32 md:py-48"
                         containerClassName="max-w-4xl"
@@ -75,30 +74,22 @@ export default function ArchitectureStudioPage() {
 
                 <div id="projects" data-section="projects">
                     <FeatureCardSix
-                        title="Selected Projects"
-                        description="Recent work exploring materiality, form, and spatial integrity"
+                        title="Our Portfolio"
+                        description="Thoughtful solutions for contemporary living and working."
                         textboxLayout="default"
                         useInvertedBackground={true}
                         features={[
                             {
-                                title: "Riverside Residence",
-                                description: "A private home responding to its landscape. Concrete, glass, and timber create a dialogue between structure and nature. Site-specific design honoring the waterfront context.",
-                                imageSrc: "https://img.b2bpic.net/free-photo/city-building-sky_23-2148107055.jpg"
+                                title: "Riverside Residence",                                description: "Modern riverfront dwelling, designed to merge seamlessly with the natural landscape. Features open-plan living, expansive glass, and a material palette of concrete, wood, and steel.",                                imageSrc: "https://img.b2bpic.net/free-photo/modern-architecture-exterior_23-2151126131.jpg"
                             },
                             {
-                                title: "Corporate Headquarters",
-                                description: "Minimal office complex emphasizing natural light and material authenticity. Steel structure with stone cladding defines a calm, focused work environment.",
-                                imageSrc: "https://img.b2bpic.net/free-photo/imposing-building-near-smaller-black-building_23-2148252731.jpg"
+                                title: "Corporate Headquarters",                                description: "Sustainable and elegant corporate campus. Focus on natural light, biophilic design, and flexible workspaces, fostering productivity and well-being.",                                imageSrc: "https://img.b2bpic.net/free-photo/building-abstract_23-2148107053.jpg"
                             },
                             {
-                                title: "Urban Studio",
-                                description: "Adaptive reuse of an industrial warehouse into creative workspace. Careful preservation of existing structure with restrained new interventions.",
-                                imageSrc: "https://img.b2bpic.net/free-photo/concrete-structure-blue-sky_181624-5763.jpg"
+                                title: "Urban Studio",                                description: "Adaptive reuse project transforming an industrial space into a vibrant creative hub. Respects original structure while introducing contemporary design elements.",                                imageSrc: "https://img.b2bpic.net/free-photo/concrete-structure-blue-sky_181624-5763.jpg"
                             },
                             {
-                                title: "Botanical Pavilion",
-                                description: "Public garden structure exploring sustainable materials and transparent design. Steel framework with living walls creates a permeable space for community gathering.",
-                                imageSrc: "https://img.b2bpic.net/free-photo/white-facade-modern-building_181624-6180.jpg"
+                                title: "Botanical Pavilion",                                description: "Innovative public pavilion within a botanical garden. Lightweight structure with translucent materials, creating an ethereal experience amidst nature.",                                imageSrc: "https://img.b2bpic.net/free-photo/white-facade-modern-building_181624-6180.jpg"
                             }
                         ]}
                         className="py-32 md:py-48"
@@ -112,32 +103,24 @@ export default function ArchitectureStudioPage() {
 
                 <div id="metrics" data-section="metrics">
                     <MetricCardTwo
-                        title="Our Practice"
-                        description="Metrics that matter to us"
+                        title="Studio at a Glance"
+                        description="Our commitment to excellence and innovation."
                         textboxLayout="default"
                         useInvertedBackground={false}
                         gridVariant="uniform-all-items-equal"
                         animationType="slide-up"
                         metrics={[
                             {
-                                id: "1",
-                                value: "18+",
-                                description: "Years of Practice"
+                                id: "1",                                value: "18+",                                description: "Years of Experience"
                             },
                             {
-                                id: "2",
-                                value: "120+",
-                                description: "Completed Projects"
+                                id: "2",                                value: "120+",                                description: "Completed Projects"
                             },
                             {
-                                id: "3",
-                                value: "4",
-                                description: "Principal Architects"
+                                id: "3",                                value: "3",                                description: "Principal Architects"
                             },
                             {
-                                id: "4",
-                                value: "42",
-                                description: "Studio Team Members"
+                                id: "4",                                value: "25",                                description: "Dedicated Professionals"
                             }
                         ]}
                         className="py-24 md:py-32"
@@ -151,9 +134,9 @@ export default function ArchitectureStudioPage() {
                 <div id="contact" data-section="contact">
                     <ContactSplit
                         background={{ variant: "plain" }}
-                        tag="Get in Touch"
-                        title="Let's Discuss Your Project"
-                        description="We explore commissions where thoughtful design and client vision align. Tell us about your space, your aspirations, your constraints."
+                        tag="Connect with Us"
+                        title="Your Vision, Our Expertise"
+                        description="Ready to transform your ideas into exceptional spaces? Let's begin a conversation about your next architectural or interior design project."
                         useInvertedBackground={true}
                         imageSrc="https://img.b2bpic.net/free-photo/grey-concrete-building-blue-sky_181624-6496.jpg"
                         imageAlt="studio workspace architects design drafting collaboration"
@@ -161,7 +144,7 @@ export default function ArchitectureStudioPage() {
                         mediaAnimation="slide-up"
                         inputPlaceholder="your@email.com"
                         buttonText="Send"
-                        termsText="We respect your inquiry. Connect with us within 48 hours."
+                        termsText="We look forward to connecting and discussing your project within 48 hours."
                         className="py-32 md:py-48"
                         tagClassName="text-sm uppercase tracking-widest"
                         titleClassName="text-4xl md:text-5xl font-light tracking-tight leading-tight mt-4"
@@ -173,32 +156,30 @@ export default function ArchitectureStudioPage() {
 
                 <div id="footer" data-section="footer">
                     <FooterBaseReveal
-                        logoText="Studio X"
+                        logoText="HPA Design Studio"
                         columns={[
                             {
-                                title: "Studio",
-                                items: [
+                                title: "Studio",                                items: [
                                     { label: "About", href: "philosophy" },
-                                    { label: "Work", href: "projects" }
+                                    { label: "Work", href: "projects" },
+                                    { label: "Services", href: "#" }
                                 ]
                             },
                             {
-                                title: "Connect",
-                                items: [
-                                    { label: "hello@studiox.com", href: "#" },
-                                    { label: "Contact", href: "contact" }
+                                title: "Connect",                                items: [
+                                    { label: "hello@hpadesign.com", href: "#" },
+                                    { label: "Inquire", href: "contact" }
                                 ]
                             },
                             {
-                                title: "Practice",
-                                items: [
+                                title: "Practice",                                items: [
                                     { label: "Residential", href: "#" },
                                     { label: "Commercial", href: "#" },
                                     { label: "Adaptive Reuse", href: "#" }
                                 ]
                             }
                         ]}
-                        copyrightText="© 2025 Studio. Timeless architecture."
+                        copyrightText="© 2025 HPA Design Studio. Architect & Interior Design Solutions."
                         className="mt-0"
                         columnTitleClassName="text-base uppercase tracking-widest font-light mb-0"
                         columnItemClassName="text-base font-light"

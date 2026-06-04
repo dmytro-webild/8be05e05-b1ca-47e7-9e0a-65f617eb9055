@@ -6,22 +6,21 @@ import "@/lib/gsap-setup";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
+import { Mulish } from "next/font/google";
 
-const halant = Halant({
-  variable: "--font-halant",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-});
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
-  title: 'Aura Architects | Minimalist Design Studio',
-  description: 'Crafting elegant, minimalist architectural designs for modern living. Explore our portfolio of innovative and sustainable spaces.',
+  title: 'HPA Design Studio | Architect & Interior Design Solutions',
+  description: 'HPA Design Studio offers minimalist architectural and interior design solutions. We craft spaces that are timeless, functional, and aesthetically serene.',
 };
+
+const mulish = Mulish({
+  variable: "--font-mulish",  subsets: ["latin"],
+});
+const inter = Inter({
+  variable: "--font-inter",  subsets: ["latin"],
+});
 
 export default function RootLayout({
   children,
@@ -31,9 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body
-          className={`${halant.variable} ${inter.variable} antialiased`}
-        >
+        <body className={`${mulish.variable} ${inter.variable} antialiased`}>
           <Tag />
           {children}
           <script
