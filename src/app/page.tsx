@@ -49,7 +49,7 @@ export default function ArchitectureStudioPage() {
                         title="Crafting Spaces. Inspiring Lives."
                         description="We design and build bespoke architectural and interior solutions, creating timeless spaces that harmonise function, form, and environment."
                         imagePosition="right"
-                        imageSrc="https://img.b2bpic.net/free-photo/minimalist-architectural-building-details_23-2151870844.jpg"
+                        imageSrc="https://img.b2bpic.net/free-photo/minimalist-architectural-building-details_23-2151870844.jpg?_wi=1"
                         imageAlt="modern building architecture minimalist interior concrete"
                         buttons={[
                             { text: "View Work", href: "projects" }
