@@ -31,6 +31,7 @@ export default function ArchitectureStudioPage() {
                         navItems={[
                             { name: "Work", id: "projects" },
                             { name: "Philosophy", id: "philosophy" },
+                            { name: "Studio Gallery", href: "/studio-gallery" },
                             { name: "Contact", id: "contact" }
                         ]}
                         button={{
@@ -122,6 +123,9 @@ export default function ArchitectureStudioPage() {
                             {
                                 id: "4",                                value: "25",                                description: "Dedicated Professionals"
                             }
+                        ]}
+                        buttons={[
+                            { text: "View Studio Images", href: "/studio-gallery" }
                         ]}
                         className="py-24 md:py-32"
                         textBoxTitleClassName="text-4xl md:text-6xl font-light tracking-tight"
